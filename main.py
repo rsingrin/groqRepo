@@ -14,7 +14,7 @@ chat_completion = client.chat.completions.create(
     messages=[
         {
             "role": "user",
-            "content": "Explain the importance of fast language models",
+            "content": "give me a weirdly urgent and persuasive discussion on cheese",
         }
     ],
     model="llama-3.3-70b-versatile",
